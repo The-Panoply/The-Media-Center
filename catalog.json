@@ -123,35 +123,101 @@
         "year": 2016,
         "type": "Movie",
         "group": "Top Picks",
-        "poster": "https://image.tmdb.org/t/p/w500/i0yw1mFbB7sNGHCs7EXZPzFkdA1.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/1zoZ0e2q34FUnT7xuEnGazBFrbL.jpg",
         "tmdb_id": 330459,
         "imdb_id": "tt3748528",
         "short_summary": "The next chapter after Andor: an ensemble Star Wars adventure involving the growing Rebel Alliance and the struggle against the Empire.",
-        "synopsis": "A standalone Star Wars adventure set immediately before A New Hope, featuring Cassian Andor and an ensemble of rebels. Best experienced after finishing Andor Season 2; avoid further plot details until viewed.",
+        "synopsis": "A rogue band of resistance fighters unite for a mission to steal the Death Star plans and bring a new hope to the galaxy.",
         "genres": [
-          "Science Fiction",
           "Action",
-          "Adventure"
+          "Adventure",
+          "Science Fiction"
         ],
         "runtime_minutes": 133,
         "cast": [
           "Felicity Jones",
           "Diego Luna",
-          "Riz Ahmed",
-          "Ben Mendelsohn",
-          "Forest Whitaker"
+          "Alan Tudyk",
+          "Donnie Yen"
         ],
-        "tmdb_rating": null,
+        "tmdb_rating": 7.5,
         "imdb_rating": null,
         "rotten_tomatoes_score": null,
         "metacritic_score": null,
         "watch_us": {
           "stream": [
-            "Disney Plus"
+            "Disney Plus",
+            "YouTube TV"
           ],
-          "rent": [],
-          "buy": [],
-          "source": "Official Disney+ listing; availability can change",
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ],
+          "stream_logos": [
+            {
+              "name": "Disney Plus",
+              "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            },
+            {
+              "name": "YouTube TV",
+              "logo": "https://image.tmdb.org/t/p/w92/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            }
+          ],
+          "rent_logos": [
+            {
+              "name": "Amazon Video",
+              "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Google Play Movies",
+              "logo": "https://image.tmdb.org/t/p/w92/aZRENwYILujqs0RVOZutTh0BVGV.png"
+            },
+            {
+              "name": "YouTube",
+              "logo": "https://image.tmdb.org/t/p/w92/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+            },
+            {
+              "name": "Fandango At Home",
+              "logo": "https://image.tmdb.org/t/p/w92/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            }
+          ],
+          "buy_logos": [
+            {
+              "name": "Amazon Video",
+              "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Google Play Movies",
+              "logo": "https://image.tmdb.org/t/p/w92/aZRENwYILujqs0RVOZutTh0BVGV.png"
+            },
+            {
+              "name": "YouTube",
+              "logo": "https://image.tmdb.org/t/p/w92/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+            },
+            {
+              "name": "Fandango At Home",
+              "logo": "https://image.tmdb.org/t/p/w92/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            }
+          ],
+          "source": "TMDb",
           "checked": "2026-11-23"
         },
         "provenance": {
@@ -7763,7 +7829,7 @@
           "rent_logos": [],
           "buy_logos": [],
           "source": "TMDb",
-          "checked": "2026-10-29"
+          "checked": "2026-11-23"
         },
         "provenance": {
           "source": "Previously recommended in Media conversation",
@@ -7772,7 +7838,7 @@
         },
         "tmdb_id": 8151,
         "synopsis": null,
-        "tmdb_rating": 6,
+        "tmdb_rating": 6.0,
         "editorial": {}
       },
       {
