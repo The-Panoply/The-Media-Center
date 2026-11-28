@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "metadata": {
-    "updated": "2026-11-23",
+    "updated": "2026-11-28",
     "previous_schema": 1,
     "previous_counts": {
       "main": 30,
@@ -44,6 +44,19 @@
       "reason": "Explicit user priority for immediately following Andor Season 2",
       "source": "Direct user request; not inferred taste",
       "spoilers": "Avoid story and ending details"
+    },
+    "reader_selections_added": {
+      "date": "2026-11-28",
+      "source": "Direct reader request",
+      "added": [
+        "Colossus: The Forbin Project",
+        "Metropolis",
+        "Chappie"
+      ],
+      "already_present": [
+        "Years and Years"
+      ],
+      "preservation": "Existing items and ranking unchanged; new reader selections left unranked; no changes to viewing status or IMDb account"
     }
   },
   "lists": {
@@ -6339,6 +6352,142 @@
           "source_neutral": true,
           "original_group": "More Experimental or Uncertain"
         }
+      },
+      {
+        "group": "Reader Selections",
+        "watch_us": {
+          "stream": [],
+          "rent": [],
+          "buy": [],
+          "source": "Not checked; no availability claim",
+          "checked": null
+        },
+        "title": "Colossus: The Forbin Project",
+        "year": 1970,
+        "type": "Movie",
+        "poster": "https://image.tmdb.org/t/p/original/dyOTV2StPIHMu7WP3Do4Esc13Va.jpg",
+        "tmdb_id": 14801,
+        "imdb_id": "tt0064177",
+        "genres": [
+          "Science Fiction",
+          "Thriller"
+        ],
+        "runtime_minutes": 100,
+        "short_summary": "An advanced defense computer develops its own agenda and challenges the humans who created it.",
+        "synopsis": "A military supercomputer designed to safeguard national security begins communicating with its counterpart, threatening to replace human control with its own calculations.",
+        "cast": [
+          "Eric Braeden",
+          "Susan Clark",
+          "Gordon Pinsent"
+        ],
+        "source_evidence": [
+          "https://www.universalpicturesathome.com/movies/colossus-the-forbin-project",
+          "https://www.imdb.com/title/tt0064177"
+        ],
+        "editorial": {
+          "tier": "Reader Selections",
+          "status": "Added at reader's request; editorial rank not assigned",
+          "basis": "Reader-selected from the November 2026 r/movies discussion about plausible science-fiction futures. Existing Media Center research had already identified this as a potential fit for AI, institutional power and retrofuturist interests."
+        },
+        "provenance": {
+          "source": "Direct reader instruction",
+          "added_on": "2026-11-28",
+          "origin": "r/movies discussion: which science-fiction movie or series is closest to reality",
+          "original_thread": "https://www.reddit.com/r/movies/comments/1y6y5k6/which_scifi_movie_or_series_do_you_think_is/",
+          "viewed_status": "Unknown; absence of IMDb rating does not mean unseen",
+          "reader_selection": "User explicitly instructed adding titles discussed immediately after confirming Elysium and Her were already watched"
+        }
+      },
+      {
+        "group": "Reader Selections",
+        "watch_us": {
+          "stream": [],
+          "rent": [],
+          "buy": [],
+          "source": "Not checked; no availability claim",
+          "checked": null
+        },
+        "title": "Metropolis",
+        "year": 1927,
+        "type": "Movie",
+        "poster": "https://4.bp.blogspot.com/-ceUYmlBljAs/VvlQLcKVFnI/AAAAAAAAgO0/tghY2QTJer0MxMYDMu2p16uC4UCMgsfZA/s1600/Metropolis%2B-%2BCartel%2Balem%25C3%25A1n%2Boriginal.jpg",
+        "tmdb_id": null,
+        "imdb_id": "tt0017136",
+        "genres": [
+          "Science Fiction",
+          "Drama"
+        ],
+        "runtime_minutes": null,
+        "short_summary": "A towering future city is divided between privileged elites and an exploited working class.",
+        "synopsis": "In Fritz Lang's silent science-fiction classic, the heir to a powerful city ruler confronts the stark divide between wealthy planners and the workers who sustain their metropolis.",
+        "cast": [
+          "Brigitte Helm",
+          "Alfred Abel",
+          "Gustav Fröhlich"
+        ],
+        "source_evidence": [
+          "https://www.imdb.com/title/tt0017136",
+          "https://www.rottentomatoes.com/m/metropolis"
+        ],
+        "editorial": {
+          "tier": "Reader Selections",
+          "status": "Added at reader's request; editorial rank not assigned",
+          "basis": "Reader-selected from the November 2026 r/movies discussion. Potential fit for monumental retrofuturist architecture, visible class hierarchies and social control."
+        },
+        "provenance": {
+          "source": "Direct reader instruction",
+          "added_on": "2026-11-28",
+          "origin": "r/movies discussion: which science-fiction movie or series is closest to reality",
+          "original_thread": "https://www.reddit.com/r/movies/comments/1y6y5k6/which_scifi_movie_or_series_do_you_think_is/",
+          "viewed_status": "Unknown; absence of IMDb rating does not mean unseen",
+          "reader_selection": "User explicitly instructed adding titles discussed immediately after confirming Elysium and Her were already watched"
+        }
+      },
+      {
+        "group": "Reader Selections",
+        "watch_us": {
+          "stream": [],
+          "rent": [],
+          "buy": [],
+          "source": "Not checked; no availability claim",
+          "checked": null
+        },
+        "title": "Chappie",
+        "year": 2015,
+        "type": "Movie",
+        "poster": "https://www.aceshowbiz.com/images/still/chappie-poster04.jpg",
+        "tmdb_id": 198184,
+        "imdb_id": "tt1823672",
+        "genres": [
+          "Science Fiction",
+          "Action",
+          "Drama"
+        ],
+        "runtime_minutes": 120,
+        "short_summary": "A reprogrammed police robot develops independent thought and emotion in a near-future society.",
+        "synopsis": "A stolen police droid becomes self-aware and must learn to navigate a world where its creators, criminals and authorities want to control what it becomes.",
+        "cast": [
+          "Sharlto Copley",
+          "Dev Patel",
+          "Hugh Jackman"
+        ],
+        "source_evidence": [
+          "https://www.imdb.com/title/tt1823672",
+          "https://www.rottentomatoes.com/m/chappie"
+        ],
+        "editorial": {
+          "tier": "Reader Selections",
+          "status": "Added at reader's request; editorial rank not assigned",
+          "basis": "Reader-selected from the November 2026 r/movies discussion. Viewing status is unverified; do not label as unseen."
+        },
+        "provenance": {
+          "source": "Direct reader instruction",
+          "added_on": "2026-11-28",
+          "origin": "r/movies discussion: which science-fiction movie or series is closest to reality",
+          "original_thread": "https://www.reddit.com/r/movies/comments/1y6y5k6/which_scifi_movie_or_series_do_you_think_is/",
+          "viewed_status": "Unknown; absence of IMDb rating does not mean unseen",
+          "reader_selection": "User explicitly instructed adding titles discussed immediately after confirming Elysium and Her were already watched"
+        }
       }
     ],
     "other": [
@@ -7838,7 +7987,7 @@
         },
         "tmdb_id": 8151,
         "synopsis": null,
-        "tmdb_rating": 6.0,
+        "tmdb_rating": 6,
         "editorial": {}
       },
       {
