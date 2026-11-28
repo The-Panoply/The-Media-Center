@@ -6357,15 +6357,72 @@
         "group": "Reader Selections",
         "watch_us": {
           "stream": [],
-          "rent": [],
-          "buy": [],
-          "source": "Not checked; no availability claim",
-          "checked": null
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ],
+          "stream_logos": [],
+          "rent_logos": [
+            {
+              "name": "Amazon Video",
+              "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Google Play Movies",
+              "logo": "https://image.tmdb.org/t/p/w92/aZRENwYILujqs0RVOZutTh0BVGV.png"
+            },
+            {
+              "name": "YouTube",
+              "logo": "https://image.tmdb.org/t/p/w92/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+            },
+            {
+              "name": "Fandango At Home",
+              "logo": "https://image.tmdb.org/t/p/w92/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            }
+          ],
+          "buy_logos": [
+            {
+              "name": "Amazon Video",
+              "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Google Play Movies",
+              "logo": "https://image.tmdb.org/t/p/w92/aZRENwYILujqs0RVOZutTh0BVGV.png"
+            },
+            {
+              "name": "YouTube",
+              "logo": "https://image.tmdb.org/t/p/w92/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+            },
+            {
+              "name": "Fandango At Home",
+              "logo": "https://image.tmdb.org/t/p/w92/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            }
+          ],
+          "source": "TMDb",
+          "checked": "2026-11-28"
         },
         "title": "Colossus: The Forbin Project",
         "year": 1970,
         "type": "Movie",
-        "poster": "https://image.tmdb.org/t/p/original/dyOTV2StPIHMu7WP3Do4Esc13Va.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/kmVDlTzERxSvBrqtQurjKf1zEy1.jpg",
         "tmdb_id": 14801,
         "imdb_id": "tt0064177",
         "genres": [
@@ -6374,11 +6431,12 @@
         ],
         "runtime_minutes": 100,
         "short_summary": "An advanced defense computer develops its own agenda and challenges the humans who created it.",
-        "synopsis": "A military supercomputer designed to safeguard national security begins communicating with its counterpart, threatening to replace human control with its own calculations.",
+        "synopsis": "The U.S. has handed over control of its nuclear defense system to the Colossus supercomputer designed by scientist Dr. Charles Forbin. It soon becomes clear, that the now-sentient Colossus is far more intelligent than its creator realized—with the fate of the world hanging in the balance.",
         "cast": [
           "Eric Braeden",
           "Susan Clark",
-          "Gordon Pinsent"
+          "Gordon Pinsent",
+          "William Schallert"
         ],
         "source_evidence": [
           "https://www.universalpicturesathome.com/movies/colossus-the-forbin-project",
@@ -6396,34 +6454,125 @@
           "original_thread": "https://www.reddit.com/r/movies/comments/1y6y5k6/which_scifi_movie_or_series_do_you_think_is/",
           "viewed_status": "Unknown; absence of IMDb rating does not mean unseen",
           "reader_selection": "User explicitly instructed adding titles discussed immediately after confirming Elysium and Her were already watched"
-        }
+        },
+        "tmdb_rating": 6.9
       },
       {
         "group": "Reader Selections",
         "watch_us": {
-          "stream": [],
-          "rent": [],
-          "buy": [],
-          "source": "Not checked; no availability claim",
-          "checked": null
+          "stream": [
+            "fuboTV",
+            "Brew",
+            "FlixFling",
+            "Eternal Family",
+            "Kino Film Collection",
+            "Artiflix"
+          ],
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home",
+            "FlixFling"
+          ],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home",
+            "FlixFling"
+          ],
+          "stream_logos": [
+            {
+              "name": "fuboTV",
+              "logo": "https://image.tmdb.org/t/p/w92/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            },
+            {
+              "name": "Brew",
+              "logo": "https://image.tmdb.org/t/p/w92/mwGw3KrIZxnACdeojp2a5cO41hi.png"
+            },
+            {
+              "name": "FlixFling",
+              "logo": "https://image.tmdb.org/t/p/w92/hkw2s2Su8EyifB9EbbQP64Fj1xA.png"
+            },
+            {
+              "name": "Eternal Family",
+              "logo": "https://image.tmdb.org/t/p/w92/2IHcGZUPqxy4HhWWN57AGEIKcCW.png"
+            },
+            {
+              "name": "Kino Film Collection",
+              "logo": "https://image.tmdb.org/t/p/w92/vzHdqyLVfEXK6dNIbsVYH28mn9k.png"
+            },
+            {
+              "name": "Artiflix",
+              "logo": "https://image.tmdb.org/t/p/w92/hO4tZhtSJ7VrVnJusimkY3MltSx.png"
+            }
+          ],
+          "rent_logos": [
+            {
+              "name": "Amazon Video",
+              "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Google Play Movies",
+              "logo": "https://image.tmdb.org/t/p/w92/aZRENwYILujqs0RVOZutTh0BVGV.png"
+            },
+            {
+              "name": "YouTube",
+              "logo": "https://image.tmdb.org/t/p/w92/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+            },
+            {
+              "name": "Fandango At Home",
+              "logo": "https://image.tmdb.org/t/p/w92/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            },
+            {
+              "name": "FlixFling",
+              "logo": "https://image.tmdb.org/t/p/w92/hkw2s2Su8EyifB9EbbQP64Fj1xA.png"
+            }
+          ],
+          "buy_logos": [
+            {
+              "name": "Amazon Video",
+              "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Fandango At Home",
+              "logo": "https://image.tmdb.org/t/p/w92/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            },
+            {
+              "name": "FlixFling",
+              "logo": "https://image.tmdb.org/t/p/w92/hkw2s2Su8EyifB9EbbQP64Fj1xA.png"
+            }
+          ],
+          "source": "TMDb",
+          "checked": "2026-11-28"
         },
         "title": "Metropolis",
         "year": 1927,
         "type": "Movie",
-        "poster": "https://4.bp.blogspot.com/-ceUYmlBljAs/VvlQLcKVFnI/AAAAAAAAgO0/tghY2QTJer0MxMYDMu2p16uC4UCMgsfZA/s1600/Metropolis%2B-%2BCartel%2Balem%25C3%25A1n%2Boriginal.jpg",
-        "tmdb_id": null,
+        "poster": "https://image.tmdb.org/t/p/w500/kr9wXRN23zLuWJIelahas1mtnYj.jpg",
+        "tmdb_id": 19,
         "imdb_id": "tt0017136",
         "genres": [
-          "Science Fiction",
-          "Drama"
+          "Drama",
+          "Science Fiction"
         ],
-        "runtime_minutes": null,
+        "runtime_minutes": 148,
         "short_summary": "A towering future city is divided between privileged elites and an exploited working class.",
-        "synopsis": "In Fritz Lang's silent science-fiction classic, the heir to a powerful city ruler confronts the stark divide between wealthy planners and the workers who sustain their metropolis.",
+        "synopsis": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences.",
         "cast": [
+          "Gustav Fröhlich",
           "Brigitte Helm",
           "Alfred Abel",
-          "Gustav Fröhlich"
+          "Rudolf Klein-Rogge"
         ],
         "source_evidence": [
           "https://www.imdb.com/title/tt0017136",
@@ -6441,35 +6590,106 @@
           "original_thread": "https://www.reddit.com/r/movies/comments/1y6y5k6/which_scifi_movie_or_series_do_you_think_is/",
           "viewed_status": "Unknown; absence of IMDb rating does not mean unseen",
           "reader_selection": "User explicitly instructed adding titles discussed immediately after confirming Elysium and Her were already watched"
-        }
+        },
+        "tmdb_rating": 8.1
       },
       {
         "group": "Reader Selections",
         "watch_us": {
-          "stream": [],
-          "rent": [],
-          "buy": [],
-          "source": "Not checked; no availability claim",
-          "checked": null
+          "stream": [
+            "Sony Pictures Core Amazon Channel"
+          ],
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home",
+            "Plex"
+          ],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ],
+          "stream_logos": [
+            {
+              "name": "Sony Pictures Core Amazon Channel",
+              "logo": "https://image.tmdb.org/t/p/w92/uNyIRlzYb0Hf7Ix6Q3MKms0ERgA.png"
+            }
+          ],
+          "rent_logos": [
+            {
+              "name": "Amazon Video",
+              "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Google Play Movies",
+              "logo": "https://image.tmdb.org/t/p/w92/aZRENwYILujqs0RVOZutTh0BVGV.png"
+            },
+            {
+              "name": "YouTube",
+              "logo": "https://image.tmdb.org/t/p/w92/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+            },
+            {
+              "name": "Fandango At Home",
+              "logo": "https://image.tmdb.org/t/p/w92/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            },
+            {
+              "name": "Plex",
+              "logo": "https://image.tmdb.org/t/p/w92/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+            }
+          ],
+          "buy_logos": [
+            {
+              "name": "Amazon Video",
+              "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Google Play Movies",
+              "logo": "https://image.tmdb.org/t/p/w92/aZRENwYILujqs0RVOZutTh0BVGV.png"
+            },
+            {
+              "name": "YouTube",
+              "logo": "https://image.tmdb.org/t/p/w92/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+            },
+            {
+              "name": "Fandango At Home",
+              "logo": "https://image.tmdb.org/t/p/w92/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            }
+          ],
+          "source": "TMDb",
+          "checked": "2026-11-28"
         },
         "title": "Chappie",
         "year": 2015,
         "type": "Movie",
-        "poster": "https://www.aceshowbiz.com/images/still/chappie-poster04.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/uuDUpzlMFomdSfNWlpEPS9nVZWV.jpg",
         "tmdb_id": 198184,
         "imdb_id": "tt1823672",
         "genres": [
-          "Science Fiction",
+          "Crime",
           "Action",
-          "Drama"
+          "Science Fiction"
         ],
         "runtime_minutes": 120,
         "short_summary": "A reprogrammed police robot develops independent thought and emotion in a near-future society.",
-        "synopsis": "A stolen police droid becomes self-aware and must learn to navigate a world where its creators, criminals and authorities want to control what it becomes.",
+        "synopsis": "Every child comes into the world full of promise, and none more so than Chappie: he is gifted, special, a prodigy. Like any child, Chappie will come under the influence of his surroundings—some good, some bad—and he will rely on his heart and soul to find his way in the world and become his own man. But there's one thing that makes Chappie different from any one else: he is a robot.",
         "cast": [
           "Sharlto Copley",
           "Dev Patel",
-          "Hugh Jackman"
+          "Hugh Jackman",
+          "Ninja"
         ],
         "source_evidence": [
           "https://www.imdb.com/title/tt1823672",
@@ -6487,7 +6707,8 @@
           "original_thread": "https://www.reddit.com/r/movies/comments/1y6y5k6/which_scifi_movie_or_series_do_you_think_is/",
           "viewed_status": "Unknown; absence of IMDb rating does not mean unseen",
           "reader_selection": "User explicitly instructed adding titles discussed immediately after confirming Elysium and Her were already watched"
-        }
+        },
+        "tmdb_rating": 6.8
       }
     ],
     "other": [
@@ -7978,7 +8199,7 @@
           "rent_logos": [],
           "buy_logos": [],
           "source": "TMDb",
-          "checked": "2026-11-23"
+          "checked": "2026-11-28"
         },
         "provenance": {
           "source": "Previously recommended in Media conversation",
@@ -7987,7 +8208,7 @@
         },
         "tmdb_id": 8151,
         "synopsis": null,
-        "tmdb_rating": 6,
+        "tmdb_rating": 6.0,
         "editorial": {}
       },
       {
